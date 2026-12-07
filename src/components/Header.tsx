@@ -56,7 +56,7 @@ export const Header: React.FC<HeaderProps> = ({
           <span className="text-primary font-mono text-base">⚡</span>
           <span className="bg-gradient-to-r from-cyan-400 to-emerald-400 bg-clip-text text-transparent font-extrabold tracking-tight">SimData</span>
           <Badge variant="outline" className="font-mono text-[10px] px-1 py-0 border-border/80 text-muted-foreground font-normal hidden sm:inline-flex">
-            v1.2.0
+            v1.3.0
           </Badge>
         </div>
 

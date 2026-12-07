@@ -1,3 +1,26 @@
+# SimData v1.3.0 Release Notes
+
+**Release Date:** December 7, 2026  
+**Build:** `v1.3.0` (macOS Apple Silicon `arm64`, macOS Intel `x64`, Windows `x64`, Windows `arm64`, Universal Web)  
+**Binary Downloads:**
+- **macOS (Apple Silicon):** [SimData-1.3.0-arm64.dmg](file:///Users/abookm1/Documents/GitHub/datastreamer/release/SimData-1.3.0-arm64.dmg) (Installer) • [SimData-1.3.0-arm64-mac.zip](file:///Users/abookm1/Documents/GitHub/datastreamer/release/SimData-1.3.0-arm64-mac.zip) (Portable)
+- **macOS (Intel):** [SimData-1.3.0-x64.dmg](file:///Users/abookm1/Documents/GitHub/datastreamer/release/SimData-1.3.0-x64.dmg) (Installer) • [SimData-1.3.0-x64-mac.zip](file:///Users/abookm1/Documents/GitHub/datastreamer/release/SimData-1.3.0-x64-mac.zip) (Portable)
+- **Windows (x64 Intel/AMD):** [SimData-Setup-1.3.0-x64.exe](file:///Users/abookm1/Documents/GitHub/datastreamer/release/SimData-Setup-1.3.0-x64.exe) (Installer) • [SimData-1.3.0-win-x64-portable.exe](file:///Users/abookm1/Documents/GitHub/datastreamer/release/SimData-1.3.0-win-x64-portable.exe) (Portable)
+- **Windows (ARM64):** [SimData-Setup-1.3.0-arm64.exe](file:///Users/abookm1/Documents/GitHub/datastreamer/release/SimData-Setup-1.3.0-arm64.exe) (Installer) • [SimData-1.3.0-win-arm64-portable.exe](file:///Users/abookm1/Documents/GitHub/datastreamer/release/SimData-1.3.0-win-arm64-portable.exe) (Portable)
+- **Figma Plugin:** [simdata-figma-plugin.zip](file:///Users/abookm1/Documents/GitHub/datastreamer/figma-plugin/simdata-figma-plugin.zip)
+
+---
+
+## Highlights
+
+SimData **v1.3.0** expands cross-platform compatibility and student web prototyping workflows:
+1. **Separate Multi-Architecture Desktop Builds:** Dedicated architecture-labeled installers and portable bundles for **macOS Apple Silicon (`arm64`)**, **macOS Intel (`x64`)**, **Windows Standard (`x64`)**, and **Windows ARM (`arm64`)**.
+2. **Optical PPG / BVP Cardiac Waveform Engine:** Added realistic Photoplethysmography (PPG / Blood Volume Pulse) waveform synthesis with systolic peak and dicrotic notch, plus a dual PPG / ECG toggle on the oscilloscope and updated Help documentation.
+3. **Web & Vibe Coding Prototyping Recipes:** Promoted **Figma Recipes** and **Vibe Coding (AI & Web)** to dedicated top-level tabs in the Help Guide (fixing tab overflow clipping), complete with copy-paste AI prompts (Cursor, Claude, Copilot, ChatGPT), full 30 Hz JSON schema reference, and a zero-dependency vanilla JS starter snippet.
+4. **Updated Examples Directory:** Refreshed `examples/web-client/` with a modern zero-dependency 30 Hz starter client (`index.html`) and Vibe Coding guide (`README.md`), and updated `examples/figma/BINDING_GUIDE.md` for all 8 native `BioData` variables including `bio_state` and `bio_stage`.
+
+---
+
 # SimData v1.2.0 Release Notes
 
 **Release Date:** November 25, 2026  

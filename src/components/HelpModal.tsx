@@ -84,7 +84,7 @@ export const HelpModal: React.FC<HelpModalProps> = ({ isOpen, onClose }) => {
               <div>
                 <DialogTitle className="text-base font-bold flex items-center gap-2">
                   <span>SimData Biometrics & Interaction Guide</span>
-                  <Badge variant="cyan" className="text-[10px] font-mono px-1.5 py-0">v1.2.0</Badge>
+                  <Badge variant="cyan" className="text-[10px] font-mono px-1.5 py-0">v1.3.0</Badge>
                 </DialogTitle>
                 <DialogDescription className="text-xs text-muted-foreground mt-0.5">
                   Clear explanations of biometric terms, calculations, sensor artifacts, Figma variables, and AI vibe coding recipes.

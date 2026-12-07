@@ -1,10 +1,10 @@
 # SimData — Biofeedback & Neurofeedback Simulator & Bridge
 
-[![Version](https://img.shields.io/badge/version-1.2.0-06b6d4?style=flat-square)](https://github.com/ecal-mid/datastreamer)
+[![Version](https://img.shields.io/badge/version-1.3.0-06b6d4?style=flat-square)](https://github.com/ecal-mid/datastreamer)
 [![License: MIT](https://img.shields.io/badge/License-MIT-emerald?style=flat-square)](https://opensource.org/licenses/MIT)
 [![Stream: 30Hz](https://img.shields.io/badge/stream-30Hz-purple?style=flat-square)](https://github.com/ecal-mid/datastreamer)
 
-**SimData** (v1.2.0) is a lightweight, zero-configuration desktop application and companion Figma plugin designed for interaction design students, creative technologists, and researchers prototyping adaptive biofeedback and neurofeedback interfaces without physical biometric sensors.
+**SimData** (v1.3.0) is a lightweight, zero-configuration desktop application and companion Figma plugin designed for interaction design students, creative technologists, and researchers prototyping adaptive biofeedback and neurofeedback interfaces without physical biometric sensors.
 
 Built with **shadcn/ui** and Tailwind CSS, SimData generates and broadcasts physiologically plausible real-time biosignals at **30 Hz** simultaneously across two network protocols:
 1. **WebSocket (`ws://127.0.0.1:8081` / `:8080`)** — Structured JSON stream for web prototypes, Figma, and TouchDesigner `WebSocket DAT`.
@@ -45,11 +45,11 @@ Built with **shadcn/ui** and Tailwind CSS, SimData generates and broadcasts phys
 Pre-built binaries for Windows and macOS are available on [GitHub Releases](https://github.com/ecal-mid/datastreamer/releases) and in the local [`release/`](release/) directory:
 
 ### Windows (x64 & ARM64)
-- **Installer:** Download **`SimData Setup 1.2.0.exe`** and run the setup wizard to install with desktop shortcuts and uninstaller.
-- **Portable:** Download **`SimData 1.2.0.exe`** to run immediately without installation.
+- **Standard PC (Intel/AMD x64):** Download **`SimData-Setup-1.3.0-x64.exe`** (installer) or **`SimData-1.3.0-win-x64-portable.exe`** (portable, no installation required).
+- **ARM Windows (Snapdragon/ARM64):** Download **`SimData-Setup-1.3.0-arm64.exe`** (installer) or **`SimData-1.3.0-win-arm64-portable.exe`** (portable).
 
-### macOS (Apple Silicon)
-1. Download **`SimData-1.2.0-arm64.dmg`** and drag **SimData.app** into your `/Applications` folder (or extract **`SimData-1.2.0-arm64-mac.zip`**).
+### macOS (Apple Silicon & Intel)
+1. Download **`SimData-1.3.0-arm64.dmg`** (Apple Silicon M1/M2/M3/M4) or **`SimData-1.3.0-x64.dmg`** (Intel Mac) and drag **SimData.app** into your `/Applications` folder (or extract the corresponding `.zip`).
 2. **First Launch (macOS Gatekeeper Note):**  
    If macOS displays *"SimData is damaged and can't be opened"*, open **Terminal** and run:
    ```bash
