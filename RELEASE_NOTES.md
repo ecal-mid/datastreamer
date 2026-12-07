@@ -13,11 +13,12 @@
 
 ## Highlights
 
-SimData **v1.3.0** expands cross-platform compatibility and student web prototyping workflows:
-1. **Separate Multi-Architecture Desktop Builds:** Dedicated architecture-labeled installers and portable bundles for **macOS Apple Silicon (`arm64`)**, **macOS Intel (`x64`)**, **Windows Standard (`x64`)**, and **Windows ARM (`arm64`)**.
-2. **Optical PPG / BVP Cardiac Waveform Engine:** Added realistic Photoplethysmography (PPG / Blood Volume Pulse) waveform synthesis with systolic peak and dicrotic notch, plus a dual PPG / ECG toggle on the oscilloscope and updated Help documentation.
-3. **Web & Vibe Coding Prototyping Recipes:** Promoted **Figma Recipes** and **Vibe Coding (AI & Web)** to dedicated top-level tabs in the Help Guide (fixing tab overflow clipping), complete with copy-paste AI prompts (Cursor, Claude, Copilot, ChatGPT), full 30 Hz JSON schema reference, and a zero-dependency vanilla JS starter snippet.
-4. **Updated Examples Directory:** Refreshed `examples/web-client/` with a modern zero-dependency 30 Hz starter client (`index.html`) and Vibe Coding guide (`README.md`), and updated `examples/figma/BINDING_GUIDE.md` for all 8 native `BioData` variables including `bio_state` and `bio_stage`.
+SimData **v1.3.0** expands cross-platform compatibility, inline biometric transparency, and student web prototyping workflows:
+1. **Inline Measure Info Buttons (Contributed by [@ddribes](https://github.com/ddribes) / Delphine Ribes Lemay, PR #1):** Added contextual `i` info buttons next to each biometric measure across the Oscilloscope and Spectral Bars (`InfoButton.tsx` & `metricInfo.ts`). Clicking any info icon opens a dialog explaining how that specific measure is computed in SimData.
+2. **Separate Multi-Architecture Desktop Builds:** Dedicated architecture-labeled installers and portable bundles for **macOS Apple Silicon (`arm64`)**, **macOS Intel (`x64`)**, **Windows Standard (`x64`)**, and **Windows ARM (`arm64`)**.
+3. **Optical PPG / BVP Cardiac Waveform Engine:** Added realistic Photoplethysmography (PPG / Blood Volume Pulse) waveform synthesis with systolic peak and dicrotic notch, plus a dual PPG / ECG toggle on the oscilloscope and updated Help documentation.
+4. **Web & Vibe Coding Prototyping Recipes:** Promoted **Figma Recipes** and **Vibe Coding (AI & Web)** to dedicated top-level tabs in the Help Guide (fixing tab overflow clipping), complete with copy-paste AI prompts (Cursor, Claude, Copilot, ChatGPT), full 30 Hz JSON schema reference, and a zero-dependency vanilla JS starter snippet.
+5. **Updated Examples Directory:** Refreshed `examples/web-client/` with a modern zero-dependency 30 Hz starter client (`index.html`) and Vibe Coding guide (`README.md`), and updated `examples/figma/BINDING_GUIDE.md` for all 8 native `BioData` variables including `bio_state` and `bio_stage`.
 
 ---
 
